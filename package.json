@@ -1,0 +1,27 @@
+{
+  "name": "docshift",
+  "version": "1.0.0",
+  "description": "A privacy-first browser-only document conversion website.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/copy-vendor.mjs",
+    "dev": "npx serve .",
+    "check": "node scripts/check-files.mjs"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "1.1.1",
+    "dompurify": "3.2.6",
+    "html2canvas": "1.4.1",
+    "jspdf": "3.0.1",
+    "jszip": "3.10.1",
+    "mammoth": "1.9.1",
+    "marked": "15.0.12",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "4.10.38",
+    "xlsx": "0.18.5"
+  },
+  "devDependencies": {
+    "serve": "14.2.4"
+  }
+}

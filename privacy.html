@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy - DocShift</title>
+    <meta name="description" content="DocShift privacy policy: files are processed locally in your browser with no uploads, no accounts, and no document-content analytics.">
+    <meta property="og:title" content="DocShift Privacy">
+    <meta property="og:description" content="How DocShift protects document privacy by keeping processing local.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://docshift.vercel.app/privacy">
+    <link rel="canonical" href="https://docshift.vercel.app/privacy">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/"><span class="brand-mark">D</span><span>DocShift</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a>
+      </nav>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><span aria-hidden="true">☾</span></button>
+    </header>
+    <main class="legal-page">
+      <h1>Privacy</h1>
+      <p>DocShift is designed so document processing happens locally in your browser. The app has no backend, no database, no user accounts, and no cloud storage.</p>
+      <h2>Files</h2>
+      <p>Selected files are read by browser APIs on your device for conversion only. DocShift does not upload files or send document contents to analytics services.</p>
+      <h2>Network</h2>
+      <p>The production app is configured with security headers that block outgoing connections from application scripts. Vendor libraries are self-hosted from the same origin.</p>
+      <h2>Local state</h2>
+      <p>DocShift stores only your theme preference in local storage. Generated download links are temporary browser object URLs and are cleared when you clear the panel or leave the page.</p>
+      <h2>Contact</h2>
+      <p>Questions about privacy can be sent through the contact page.</p>
+    </main>
+    <footer class="site-footer"><span>DocShift</span><span><a href="/">Home</a></span></footer>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

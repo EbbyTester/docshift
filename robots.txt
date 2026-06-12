@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://docshift.vercel.app/sitemap.xml
