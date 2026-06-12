@@ -1,8 +1,12 @@
+import { inject } from "@vercel/analytics";
 import { convertFiles, tools } from "./converter.js";
 
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
 const MAX_FILES = 5;
 const MAX_BATCH_SIZE = 25 * 1024 * 1024;
+
+// Initialize Vercel Web Analytics
+inject();
 
 const state = {
   selectedTool: tools[2],
